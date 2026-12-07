@@ -1,0 +1,19 @@
+{
+  "name": "ziven-incident-db",
+  "version": "1.0.0",
+  "description": "Esquema PostgreSQL/Supabase y seed de Ziven Incident",
+  "private": true,
+  "main": "seed.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "db:setup": "node seed.js --schema"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.5"
+  }
+}
